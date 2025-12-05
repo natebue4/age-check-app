@@ -6,14 +6,12 @@ __pycache__/
 *.egg-info/
 dist/
 build/
-.eggs/
 
 # Virtual environment
-.venv/
-venv/
-env/
+.venv.
+.env/
 
-# Editor / OS
+#editor / OS
 .vscode/
 .idea/
 *.swp
@@ -22,5 +20,5 @@ env/
 # Logs and data
 kbwi_metar_log.txt
 
-# Byte-compiled / cache
+#Byte-compiled / cache
 pip-wheel-metadata/
